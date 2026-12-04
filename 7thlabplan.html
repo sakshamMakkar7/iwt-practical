@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Experiment 7 - HTML5 Form Validation</title>
+</head>
+<body>
+
+<table width="100%" cellpadding="3">
+    <tr>
+        <td width="18%">
+            <img src="https://www.chitkara.edu.in/blogs/wp-content/uploads/2024/06/How-Chitkara-University-Set.jpg"
+                 alt="Chitkara University" width="85" height="60">
+        </td>
+        <td align="center">
+            <h2>CHITKARA UNIVERSITY</h2>
+            <h3>Student Registration Portal</h3>
+            <b>Experiment 7: HTML5 Form Validation</b>
+        </td>
+    </tr>
+</table>
+
+<hr>
+
+<h3 align="center">STUDENT REGISTRATION FORM</h3>
+
+<form action="#" method="post">
+<table width="100%" cellpadding="4">
+    <tr>
+        <td width="25%">Full Name:</td>
+        <td width="40%">
+            <input type="text" name="fullname" required
+                   minlength="3" maxlength="40"
+                   placeholder="Enter full name">
+        </td>
+        <td rowspan="9" width="35%" align="center" valign="top">
+            <img src="https://dfhe5ze0n4pxu.cloudfront.net/College/Image/Image-1737800153401.JPG"
+                 alt="Chitkara University Punjab Campus"
+                 width="220" height="180">
+            <p><b>Chitkara University, Punjab</b></p>
+            <p><i>Learn. Innovate. Achieve.</i></p>
+        </td>
+    </tr>
+
+    <tr>
+        <td>Email Address:</td>
+        <td><input type="email" name="email" required
+                   placeholder="student@example.com"></td>
+    </tr>
+
+    <tr>
+        <td>Mobile Number:</td>
+        <td><input type="tel" name="mobile" required
+                   pattern="[0-9]{10}" maxlength="10"
+                   title="Enter exactly 10 digits"
+                   placeholder="10-digit number"></td>
+    </tr>
+
+    <tr>
+        <td>Date of Birth:</td>
+        <td><input type="date" name="dob" required></td>
+    </tr>
+
+    <tr>
+        <td>Roll Number:</td>
+        <td><input type="text" name="roll" required
+                   pattern="[0-9]{10}"
+                   title="Enter a 10-digit roll number"
+                   placeholder="10-digit roll number"></td>
+    </tr>
+
+    <tr>
+        <td>Programme:</td>
+        <td>
+            <select name="programme" required>
+                <option value="">Select Programme</option>
+                <option>B.Tech</option>
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>M.Tech</option>
+            </select>
+        </td>
+    </tr>
+
+    <tr>
+        <td>Specialisation:</td>
+        <td>
+            <input type="radio" name="branch" value="CSE" required> CSE
+            <input type="radio" name="branch" value="AI/ML"> AI/ML
+            <input type="radio" name="branch" value="ECE"> ECE
+        </td>
+    </tr>
+
+    <tr>
+        <td>Password:</td>
+        <td><input type="password" name="password" required
+                   minlength="8" maxlength="20"
+                   title="Enter at least 8 characters"></td>
+    </tr>
+
+    <tr>
+        <td>Age:</td>
+        <td><input type="number" name="age"
+                   min="16" max="60" required></td>
+    </tr>
+
+    <tr>
+        <td>Address:</td>
+        <td colspan="2">
+            <textarea name="address" rows="2" cols="35"
+                      required placeholder="Enter your address"></textarea>
+        </td>
+    </tr>
+
+    <tr>
+        <td>Declaration:</td>
+        <td colspan="2">
+            <input type="checkbox" name="declaration" required>
+            I confirm that the information is correct.
+        </td>
+    </tr>
+
+    <tr>
+        <td colspan="3" align="center">
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear Form">
+        </td>
+    </tr>
+</table>
+</form>
+
+<hr>
+
+<h3 align="center">HTML5 VALIDATION FEATURES</h3>
+
+<table width="100%" border="1" cellpadding="4">
+    <tr>
+        <th>Attribute</th>
+        <th>Purpose</th>
+    </tr>
+    <tr>
+        <td>required</td>
+        <td>Makes a field compulsory.</td>
+    </tr>
+    <tr>
+        <td>type="email"</td>
+        <td>Checks the email format.</td>
+    </tr>
+    <tr>
+        <td>pattern</td>
+        <td>Validates input against a pattern.</td>
+    </tr>
+    <tr>
+        <td>minlength / maxlength</td>
+        <td>Controls text length.</td>
+    </tr>
+    <tr>
+        <td>min / max</td>
+        <td>Defines a numeric range.</td>
+    </tr>
+</table>
+
+<p><b>Learning Outcome:</b> Learned to create a student registration form using HTML5 input controls and validation attributes.</p>
+
+<h2 align="center">CHITKARA UNIVERSITY CAMPUS</h2>
+
+
+<p align="center">
+    <b>Introduction to Web Technologies | Experiment 7</b>
+</p>
+
+</body>
+</html>
