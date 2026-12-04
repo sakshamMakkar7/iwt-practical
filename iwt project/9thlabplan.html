@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | Chitkara University</title>
+</head>
+
+<body>
+
+<header>
+    <table width="100%" cellpadding="3">
+        <tr>
+            <td width="20%">
+                <img src="https://www.chitkara.edu.in/chitkara-university-logo.png"
+                     alt="Chitkara University" width="150" height="120">
+            </td>
+            <td align="center">
+                <h1>CHITKARA UNIVERSITY</h1>
+                <h2>STUDENT PORTAL</h2>
+                <p><b>Learn | Connect | Achieve</b></p>
+            </td>
+        </tr>
+    </table>
+</header>
+
+<hr>
+
+<nav align="center">
+    <a href="#dashboard">Dashboard</a> |
+    <a href="#academics">Academics</a> |
+    <a href="#notices">Notices</a> |
+    <a href="#feedback">Feedback</a>
+</nav>
+
+<hr>
+
+<main>
+    <section id="dashboard">
+        <h2 align="center">WELCOME TO THE STUDENT PORTAL</h2>
+        <p>
+            This demonstration portal helps students access academic
+            information, view notices and submit feedback through a
+            simple and organized webpage.
+        </p>
+
+        <table width="100%" border="1" cellpadding="7">
+            <tr>
+                <th>Student Information</th>
+                <th>Academic Details</th>
+            </tr>
+            <tr>
+                <td>Name: Saksham Makkar</td>
+                <td>Programme: B.Tech CSE Core</td>
+            </tr>
+            <tr>
+                <td>University: Chitkara University</td>
+                <td>Semester: 1</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <section id="academics">
+        <h2>Academic Resources</h2>
+        <ul>
+            <li>Class timetable and schedules</li>
+            <li>Course materials and practical files</li>
+            <li>Assignment and examination updates</li>
+            <li>Attendance and academic progress</li>
+        </ul>
+        <p>
+            <a href="https://www.chitkara.edu.in/" target="_blank">
+                Visit Official Chitkara Website
+            </a>
+        </p>
+    </section>
+
+    <hr>
+
+    <section id="notices">
+        <h2>Important Notices</h2>
+        <table width="100%" border="1" cellpadding="5">
+            <tr>
+                <th>Notice</th>
+                <th>Action</th>
+            </tr>
+            <tr>
+                <td>Check your latest timetable</td>
+                <td>Visit the official student portal</td>
+            </tr>
+            <tr>
+                <td>Practical file submission</td>
+                <td>Follow faculty instructions</td>
+            </tr>
+            <tr>
+                <td>Examination updates</td>
+                <td>Check official announcements</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <section id="feedback">
+        <h2>Student Feedback Form</h2>
+
+        <form onsubmit="document.getElementById('message').textContent='Thank you! Your feedback has been entered in this demonstration.'; return false;">
+            <label for="studentname">Student Name:</label><br>
+            <input type="text" id="studentname" name="studentname"
+                   placeholder="Enter your name" required>
+            <br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+            <br><br>
+
+            <label for="rating">Rate the Portal:</label><br>
+            <select id="rating" name="rating" required>
+                <option value="">Select Rating</option>
+                <option>Excellent</option>
+                <option>Good</option>
+                <option>Average</option>
+                <option>Needs Improvement</option>
+            </select>
+            <br><br>
+
+            <label for="comments">Comments:</label><br>
+            <textarea id="comments" name="comments" rows="3"
+                      cols="35" placeholder="Write your feedback"
+                      required></textarea>
+            <br><br>
+
+            <button type="submit">Submit Feedback</button>
+            <button type="reset">Clear Form</button>
+            <p id="message" role="status"></p>
+        </form>
+    </section>
+</main>
+
+<hr>
+
+<h2 align="center">CHITKARA UNIVERSITY CAMPUS</h2>
+<center>
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Turing_block,_Chitkara_University,_Punjab_Campus.jpg"
+         alt="Chitkara University Punjab Campus"
+         width="600" height="200">
+    <p><b>Chitkara University, Punjab</b></p>
+</center>
+<center>
+
+    <img src="https://www.chitkara.edu.in/blogs/wp-content/uploads/2024/06/How-Chitkara-University-Set.jpg"
+         alt="Chitkara University Punjab Campus"
+         width="600" height="200">
+    <p><b>Chitkara University, Punjab</b></p>
+</center>
+"
+         alt="Chitkara University Punjab Campus"
+         width="600" height="200">
+    <p><b>Chitkara University, Punjab</b></p>
+</center>
+
+<footer>
+    <hr>
+    <p align="center">
+        <b>Experiment 9 | Introduction to Web Technologies</b><br>
+        Prepared by: Saksham Makkar | CSE Core | 2026<br>
+        <a href="#top">Back to Top</a>
+    </p>
+</footer>
+
+</body>
+</html>
