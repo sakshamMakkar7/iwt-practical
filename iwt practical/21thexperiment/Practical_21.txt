@@ -1,0 +1,30 @@
+Practical 21 - Cross-Browser Testing and Resource Optimization
+
+
+
+Aim: A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+Theory: Webpages must perform reliably across diverse browsers (Chrome, Firefox, Edge, Safari) and screen sizes while loading quickly on varying network speeds.
+
+Cross-Browser & Responsive Testing: Verifies that CSS Grid, Flexbox, fonts, and media queries render consistently across viewport widths and browser engines, catching overflow, clipping, or unsupported property issues early.
+Resource Optimization: Improves page load speed and Core Web Vitals by sizing and compressing images appropriately, avoiding redundant CSS rules, using clean responsive image scaling (max-width: 100%; height: auto;), and minimizing blocking assets.
+
+Explanation:
+
+This experiment uses the WanderWorld Travel Explorer webpage (21thlabplan.html and 21style.css) to demonstrate multi-screen responsiveness and resource optimization.
+
+The layout combines CSS Grid and Flexbox for Popular Destinations (Mountain Adventures, Beach Holidays, Modern Cities), Travel Gallery images, Travel Tips, and a contact form.
+
+Explicit image dimensions, responsive scaling, and clean single-stylesheet organization in 21style.css minimize layout shifts and redundant requests.
+
+Media queries adjust grid columns, typography, and spacing across desktop, tablet, and mobile breakpoints.
+
+Conclusion: Thus, a media-rich responsive webpage was tested across screen sizes and optimized for cleaner CSS structure and efficient image/media loading. Resolving compatibility and layout issues ensures a smooth experience across devices and browsers.
+
+Performance optimization and cross-browser testing are vital steps before deploying any public website.
+
+
+
+Notes:
+
+Referenced code files: 21thlabplan.html and 21style.css.

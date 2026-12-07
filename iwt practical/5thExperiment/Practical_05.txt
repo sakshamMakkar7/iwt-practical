@@ -1,0 +1,35 @@
+Practical 05 - College Event Webpage with Multimedia
+
+
+
+Aim: Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Theory: Modern webpages engage users through rich multimedia content alongside text. HTML5 natively supports embedding images, audio, and video without requiring third-party browser plugins.
+
+Images (<img>): Embedded using the src attribute for the file or URL, alt for descriptive alternative text (critical for accessibility and broken-image fallback), and width/height attributes for sizing.
+Audio (<audio>): Plays sound files directly in the browser using attributes such as controls, autoplay, loop, and muted, often paired with <source> elements for format compatibility (MP3, OGG, WAV).
+Video (<video>): Embeds native video playback with controls, poster, width, and height attributes, while <iframe> is commonly used to embed hosted videos from platforms such as YouTube.
+
+Explanation:
+
+This experiment builds a Chitkara University College Events and Lit Fest webpage.
+
+A navigation bar links to #home, #events, #gallery, #video, and #contact sections.
+
+An events table summarizes Literary Fest, Cultural Fest, and Technical Events with descriptions and activity categories.
+
+The Event Gallery uses multiple <img> elements with descriptive alt attributes to showcase Lit Fest, Festival Session, and University Celebration photographs.
+
+A hyperlink opens the official Chitkara Lit Fest website in a new tab (target='_blank').
+
+The Video section embeds a Chitkara Lit Fest video using an <iframe> element pointing to YouTube.
+
+Conclusion: Thus, a college event webpage incorporating images, structured event tables, external links, and embedded video was successfully created. Multimedia elements make event pages more engaging and informative for students and visitors.
+
+Combining native HTML5 <audio> and <video> elements with accessible alt text and responsive sizing prepares webpages for modern, media-rich user experiences.
+
+
+
+Notes:
+
+Referenced code file: 5thlabplan.html. Note: 5thlabplan.html embeds video via <iframe>; a native <audio controls> element can be added alongside it to demonstrate HTML5 audio playback as well.

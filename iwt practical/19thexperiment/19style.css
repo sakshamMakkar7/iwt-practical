@@ -1,0 +1,199 @@
+/* Basic Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+    color: #333;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #1e3a8a, #2563eb);
+}
+
+header h1 {
+    font-size: 34px;
+    font-weight: bold;
+}
+
+/* Navigation */
+.navbar-brand {
+    font-size: 21px;
+}
+
+.nav-link {
+    margin-left: 10px;
+}
+
+.nav-link:hover {
+    color: #93c5fd !important;
+}
+
+/* Welcome Section */
+.welcome {
+    background-color: #dbeafe;
+    line-height: 1.8;
+}
+
+.welcome h2 {
+    color: #172554;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Section Headings */
+.section-heading {
+    color: #1e40af;
+    font-weight: bold;
+}
+
+/* Dashboard Cards */
+.dashboard-card {
+    background-color: white;
+    border: 1px solid #dbeafe;
+    border-radius: 10px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.dashboard-card h5 {
+    color: #1e40af;
+    margin-top: 10px;
+}
+
+.dashboard-card p {
+    color: #64748b;
+}
+
+.dashboard-card a {
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* Services Section */
+.services-section {
+    background-color: #eaf1ff;
+}
+
+.service-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card h4 {
+    color: #1e40af;
+}
+
+/* Registration Form */
+.form-container {
+    max-width: 650px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.form-label {
+    font-weight: bold;
+    color: #334155;
+}
+
+.form-control,
+.form-select {
+    border-radius: 6px;
+    padding: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37,99,235,0.2);
+}
+
+/* Notice Board */
+.notice-section {
+    background-color: #dbeafe;
+}
+
+.notice-section h2 {
+    color: #172554;
+    font-weight: bold;
+}
+
+.notice-box {
+    background-color: white;
+    height: 100%;
+    border-radius: 8px;
+    border-left: 4px solid #2563eb;
+}
+
+.notice-box h5 {
+    color: #1e40af;
+}
+
+.notice-box p {
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* Student Information */
+.student-info {
+    background-color: white;
+    line-height: 1.7;
+}
+
+.student-info h2 {
+    color: #1e40af;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: #172554;
+    line-height: 1.7;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 6px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 576px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .welcome {
+        padding: 35px 15px !important;
+    }
+
+    .form-container {
+        padding: 20px;
+    }
+
+    .dashboard-card {
+        padding: 12px !important;
+    }
+
+    .dashboard-card h5 {
+        font-size: 15px;
+    }
+
+    .student-info {
+        padding: 25px 10px !important;
+    }
+}

@@ -1,0 +1,37 @@
+Practical 02 - Personal Profile
+
+
+
+Aim: Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Theory: HTML5 is the fifth and most advanced version of HyperText Markup Language, which forms the structural backbone of all webpages. It is platform-independent, allowing webpages to render consistently across browsers and devices without modification.
+
+An HTML5 document is organized into two primary sections inside the <html> root element:
+Head Section (<head>): Contains metadata about the webpage, including character encoding (<meta charset="UTF-8">), the page title (<title>) shown in the browser tab, and links to external resources.
+Body Section (<body>): Contains all visible content displayed in the browser window, such as headings, paragraphs, images, lists, tables, and links.
+
+Headings (<h1> to <h6>) establish content hierarchy and improve readability and search engine optimization (SEO). Paragraphs (<p>) group text into structured blocks, while inline formatting tags such as <b>, <i>, <u>, and <mark> emphasize key details. HTML comments (<!-- ... -->) allow developers to document code without affecting browser output. Hyperlinks (<a href="...">) connect webpages to external sites, internal pages, or page anchors.
+
+Explanation:
+
+This experiment creates a structured personal profile webpage for Saksham Makkar, a first-year B.Tech. CSE Core student at Chitkara University, Punjab.
+
+HTML comments (<!-- UNIVERSITY HEADER -->, <!-- PERSONAL PROFILE -->, <!-- INTRODUCTION -->) document major sections of the source code.
+
+Headings (<h1>, <h2>, <h3>) organize the university banner, personal introduction, academic profile table, technical interests, hobbies, personal qualities, and career goals.
+
+Text formatting tags (<b>) highlight key labels, roles, and technical skills such as C Programming and HTML5.
+
+Unordered lists (<ul>) present technical interests and hobbies in a clean, scannable format.
+
+Hyperlinks provide direct navigation to external university resources.
+
+Conclusion: Thus, a personal profile webpage was successfully created using HTML5, demonstrating document structure, headings, paragraphs, text formatting, comments, and hyperlinks. The experiment confirmed how foundational HTML5 tags combine to produce a clear, readable, and well-organized webpage.
+
+These core structural skills provide the basis for later experiments involving semantic HTML5 elements, forms, multimedia, and CSS styling.
+
+
+
+Notes:
+
+Referenced code file: 2ndlabplan.html. Note that one image tag references a PDF brochure URL; replace with a valid image URL if needed for visual rendering.

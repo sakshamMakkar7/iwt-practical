@@ -1,0 +1,29 @@
+Practical 20 - Debugging and Validating HTML5 and CSS3
+
+
+
+Aim: A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+Theory: Debugging and validation are critical quality assurance steps in web development. Even small syntax mistakes—such as unclosed tags, misspelled CSS properties, broken relative paths, or conflicting box-model rules—can break layouts and navigation.
+
+Browser Developer Tools (Elements, Console, and Network panels) help developers inspect computed CSS styles, visualize box-model margins/padding, identify broken resource requests (404 errors), and test fixes live in the browser. After fixing layout, link, and syntax issues, running the code through official validators such as the W3C Markup Validation Service (for HTML5) and W3C CSS Validation Service (for CSS3) ensures standards compliance and cross-browser reliability.
+
+Explanation:
+
+This experiment presents the corrected and validated TechWorld Learning Portal webpage (20thlabplan.html and 20style.css).
+
+Structural alignment issues across the hero banner, About section, Learning Services cards, Why Choose TechWorld highlights, and contact form are resolved using clean Flexbox rules and box-sizing: border-box.
+
+Internal navigation links (#about, #services, #why, #contact) and form controls are verified to ensure every link and input functions properly.
+
+Clean HTML5 semantics and well-formed CSS3 rules (with responsive @media queries) ensure the code passes W3C HTML and CSS validation.
+
+Conclusion: Thus, alignment defects, broken links, and HTML/CSS errors were identified, corrected using Browser Developer Tools, and verified against web standards. Proper alignment, working navigation, and valid markup ensure consistent rendering across browsers.
+
+Regularly inspecting elements in DevTools and validating code prevents subtle bugs from reaching production.
+
+
+
+Notes:
+
+Referenced code files: 20thlabplan.html and 20style.css.

@@ -1,0 +1,35 @@
+Practical 10 - Accessible College Event Webpage
+
+
+
+Aim: Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+Theory: Web accessibility (a11y) ensures that websites and web applications can be perceived, understood, navigated, and interacted with by people with visual, auditory, motor, or cognitive disabilities. Accessible design also benefits all users across different devices and environments.
+
+Essential HTML5 accessibility practices include:
+Semantic Landmarks: Using <header>, <nav>, <main>, <section>, and <footer> so assistive technologies like screen readers can jump directly between page regions.
+Alternative Text (alt): Providing meaningful alt descriptions on every <img> element so screen readers can describe visual content.
+Accessible Form Controls: Associating every input with a <label for="..."> element so screen readers announce the field's purpose and clicking the label focuses the control.
+Keyboard Navigation and Multimedia: Ensuring all links, buttons, and form controls are reachable via the Tab key and providing controls on <audio> and <video> elements.
+
+Explanation:
+
+This experiment builds an accessible TechNova Innovation Expo 2026 webpage for Chitkara University.
+
+Semantic landmarks (<header>, <nav>, <main>, <section>, <footer>) define clear regions for assistive technologies.
+
+All images in the About and Robotics Gallery sections include descriptive alt attributes explaining what is shown.
+
+An <audio controls> element (referencing technova-audio.mp3) and an embedded YouTube <iframe> provide accessible multimedia playback.
+
+The registration form explicitly binds <label for='...'> elements to text and email inputs alongside keyboard-accessible Submit and Reset buttons.
+
+Conclusion: Thus, an accessible college webpage was created using semantic HTML5 landmarks, meaningful image alt text, properly labeled form controls, and keyboard-navigable elements. These features make the content usable by a wider audience, including screen-reader and keyboard-only users.
+
+Building accessibility into the HTML structure from the start is far more effective and reliable than retrofitting it later.
+
+
+
+Notes:
+
+Referenced code file: 10thlabplan.html. Referenced local audio file not supplied separately: technova-audio.mp3.

@@ -1,0 +1,295 @@
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #334155;
+    font-size: 1rem;
+}
+
+/* Header */
+header {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Navigation */
+nav {
+    background-color: #1e40af;
+    padding: 1rem;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 1rem;
+    font-size: 1rem;
+}
+
+nav a:hover {
+    color: #facc15;
+}
+
+/* Breaking News */
+.breaking {
+    background-color: #fee2e2;
+    color: #991b1b;
+    padding: 1rem;
+    text-align: center;
+    font-size: 1rem;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 2rem auto;
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+/* Main News */
+.main-news {
+    flex: 3;
+    min-width: 0;
+}
+
+.main-news h2,
+.sidebar h2 {
+    color: #172554;
+    margin-bottom: 1.2rem;
+}
+
+/* Featured News */
+.featured {
+    background-color: white;
+    border-radius: 0.7rem;
+    overflow: hidden;
+    margin-bottom: 2rem;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.news-image {
+    background-color: #dbeafe;
+    height: 12rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 5rem;
+}
+
+.news-content {
+    padding: 1.5rem;
+}
+
+.news-content h3 {
+    color: #172554;
+    margin: 0.8rem 0;
+    font-size: 1.4rem;
+}
+
+.news-content p {
+    line-height: 1.7;
+    margin-bottom: 1rem;
+}
+
+.news-content a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Category */
+.category {
+    color: #2563eb;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+/* News Grid */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.2rem;
+}
+
+/* News Cards */
+.news-card {
+    background-color: white;
+    padding: 1.2rem;
+    border-radius: 0.7rem;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+}
+
+.card-image {
+    background-color: #eff6ff;
+    height: 8rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3.5rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.news-card h3 {
+    color: #172554;
+    margin: 0.6rem 0;
+    font-size: 1.1rem;
+}
+
+.news-card p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Sidebar */
+.sidebar {
+    flex: 1;
+    min-width: 220px;
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 0.7rem;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+}
+
+.sidebar ul {
+    padding-left: 1.2rem;
+    line-height: 2.5;
+}
+
+/* Newsletter */
+.newsletter {
+    background-color: #dbeafe;
+    padding: 1rem;
+    margin-top: 2rem;
+    border-radius: 0.5rem;
+}
+
+.newsletter h3 {
+    color: #172554;
+    margin-bottom: 0.7rem;
+}
+
+.newsletter p {
+    margin-bottom: 1rem;
+}
+
+.newsletter input {
+    width: 100%;
+    padding: 0.7rem;
+    border: 1px solid #94a3b8;
+    border-radius: 0.3rem;
+    margin-bottom: 0.7rem;
+}
+
+button {
+    background-color: #1e40af;
+    color: white;
+    padding: 0.7rem;
+    border: none;
+    border-radius: 0.3rem;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #172554;
+}
+
+/* Contact */
+.contact {
+    background-color: #dbeafe;
+    text-align: center;
+    padding: 2rem;
+    line-height: 1.9;
+}
+
+.contact h2 {
+    color: #172554;
+    margin-bottom: 1rem;
+}
+
+/* Footer */
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* Tablet Breakpoint */
+@media (max-width: 900px) {
+
+    .container {
+        width: 95%;
+        gap: 1rem;
+    }
+
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav a {
+        margin: 0 0.5rem;
+    }
+}
+
+/* Mobile Breakpoint */
+@media (max-width: 600px) {
+
+    header {
+        padding: 1.5rem 0.5rem;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 0.5rem;
+        font-size: 0.9rem;
+    }
+
+    .container {
+        flex-direction: column;
+        width: 92%;
+    }
+
+    .main-news,
+    .sidebar {
+        width: 100%;
+    }
+
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .news-image {
+        height: 9rem;
+    }
+
+    .contact {
+        padding: 1.5rem 0.8rem;
+    }
+}

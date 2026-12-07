@@ -1,0 +1,37 @@
+Practical 04 - Course Information Webpage
+
+
+
+Aim: Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Theory: Structured presentation is essential for educational and course information webpages. HTML provides dedicated elements for lists, tabular data, and navigation to keep complex curriculum details clear and accessible.
+
+Ordered Lists (<ol>): Display items in a numbered sequence, ideal for step-by-step skills, priorities, or ranked topics.
+Unordered Lists (<ul>): Display bulleted items where sequence is not strict, such as subjects, tools, or key features.
+Nested Lists: Place one list inside a list item (<li>) of another list, enabling hierarchical grouping such as categories and sub-topics.
+Tables (<table>, <tr>, <th>, <td>): Organize structured two-dimensional data into rows and columns with clear header cells (<th>) for comparisons, schedules, and course mappings.
+Hyperlinks and Navigation Links: Use <a href="#section"> for intra-page jump links and <a href="https://..."> for external reference documentation.
+
+Explanation:
+
+This experiment creates a CSE Course Information Webpage for Chitkara University.
+
+A top navigation bar uses anchor links (#about, #courses, #careers, #resources) to jump directly to key sections of the page.
+
+Nested lists combine an ordered list (<ol>) with inner unordered lists (<ul>) under 'Courses and Learning Areas' to group Computer Science, Web Technologies, and Specialisations.
+
+Unordered lists detail Important Subjects and Practical Learning activities, while an ordered list highlights essential Student Skills.
+
+Two structured HTML tables present a Course Information Table (Area vs. Learning Focus) and a Career Opportunities mapping (Learning Area vs. Career).
+
+External hyperlinks in the Useful Resources section link to Chitkara University and MDN HTML documentation.
+
+Conclusion: Thus, a comprehensive course information webpage was created using ordered lists, unordered lists, nested lists, tables, hyperlinks, and internal navigation links. The combination of hierarchical lists and tabular comparisons makes curriculum information easy to scan.
+
+These techniques are fundamental for building clear documentation, academic portals, and structured data pages.
+
+
+
+Notes:
+
+Referenced code file: 4thlabplan.html.

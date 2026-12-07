@@ -1,0 +1,113 @@
+/* Basic Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+    color: #333;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #1e40af, #2563eb) !important;
+}
+
+header h1 {
+    font-size: 36px;
+}
+
+/* Navigation */
+.navbar .nav-link {
+    margin-left: 12px;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #93c5fd;
+}
+
+/* Welcome Section */
+.welcome {
+    background-color: #dbeafe;
+    line-height: 1.8;
+}
+
+.welcome h2 {
+    color: #172554;
+}
+
+/* About Section */
+.about-box {
+    background-color: #dbeafe;
+    border-radius: 12px;
+    border: 1px solid #bfdbfe;
+}
+
+.about-box h3 {
+    color: #1e40af;
+}
+
+/* Courses Section */
+.courses-section {
+    background-color: #eaf1ff;
+}
+
+.course-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Feature Boxes */
+.feature-box {
+    background-color: white;
+    border: 1px solid #dbeafe;
+    border-radius: 10px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.feature-box:hover {
+    background-color: #dbeafe;
+}
+
+/* Student Section */
+.student-section {
+    background-color: #dbeafe;
+    line-height: 1.6;
+}
+
+.student-section h2 {
+    color: #172554;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 6px;
+}
+
+/* Footer */
+footer {
+    background-color: #172554 !important;
+    line-height: 1.7;
+}
+
+/* Mobile Screen */
+@media (max-width: 576px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    .welcome {
+        padding: 30px 15px !important;
+    }
+
+    .about-box {
+        margin-top: 10px;
+    }
+}

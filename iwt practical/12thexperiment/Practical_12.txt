@@ -1,0 +1,38 @@
+Practical 12 - CSS Selectors, Specificity, and Inheritance
+
+
+
+Aim: Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+Theory: CSS selectors target specific HTML elements to apply styling rules. Understanding how selectors work—and how conflicts between rules are resolved—is essential for predictable styling.
+
+Common selector types include:
+Element Selectors (e.g., body, h2, table): Target all instances of an HTML tag.
+Class Selectors (e.g., .card, .skill): Target any element with a matching class attribute, reusable across multiple elements.
+ID Selectors (e.g., #profile, #contact): Target a single unique element with a matching id attribute.
+Attribute Selectors (e.g., a[href^="mailto:"]): Target elements based on the presence or value of an HTML attribute.
+Combined Selectors (e.g., nav a, .card h2): Combine relationships such as descendant or child matching for precise targeting.
+
+Specificity determines which rule wins when multiple rules target the same element (Inline > ID > Class/Attribute/Pseudo-class > Element). Inheritance allows certain properties (like font-family and color) set on parent elements such as body to pass down automatically to child elements.
+
+Explanation:
+
+This experiment builds a Student Profile Portal for Saksham Makkar (Roll Number 2610990677, B.E. CSE) styled with 12style.css.
+
+Element selectors style body, header, nav, table, and footer, while body font-family and text color demonstrate CSS inheritance.
+
+Class selectors (.container, .card, .profile-box, .avatar, .student-name, .skills, .skill) style reusable layout blocks and skill badges.
+
+ID selectors (#profile, #education, #skills, #contact) identify major page sections for both navigation and targeted styling.
+
+Combined and pseudo-class selectors (such as nav a, nav a:hover) refine link appearance and spacing.
+
+Conclusion: Thus, a student profile webpage was created demonstrating element, class, ID, attribute, and combined selectors alongside CSS specificity and inheritance. By organizing rules cleanly, styles remain modular and easy to override when needed.
+
+Mastering selector specificity and inheritance prevents styling conflicts in larger, multi-component stylesheets.
+
+
+
+Notes:
+
+Referenced code files: 12thlabplan.html and 12style.css.

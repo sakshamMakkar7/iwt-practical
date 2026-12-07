@@ -1,0 +1,37 @@
+Practical 08 - SEO-Friendly College Course Webpage
+
+
+
+Aim: Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Theory: Search Engine Optimization (SEO) is the practice of structuring and describing a webpage so search engines can accurately crawl, index, and rank its content. Good SEO begins with clean HTML5 semantics and well-crafted metadata inside the <head> section.
+
+Essential SEO and document metadata elements include:
+<title>: Defines a concise, descriptive page title displayed in browser tabs and search engine result headlines.
+<meta name="description">: Provides a brief summary of the page content often shown as the search snippet.
+<meta name="keywords"> and <meta name="author">: Document relevant topic keywords and content authorship.
+<meta name="viewport">: Configures responsive scaling on mobile devices, an important ranking and usability factor.
+<link rel="icon">: Attaches a favicon to display the site's icon in browser tabs and bookmarks.
+Semantic Structure and Headings: Using <header>, <nav>, <main>, <section>, <footer>, a single clear <h1>, and logical <h2> subheadings helps search engines understand page hierarchy.
+
+Explanation:
+
+This experiment builds an SEO-optimized B.Tech Computer Science and Engineering course webpage for Chitkara University.
+
+The <head> includes UTF-8 charset, viewport meta tag, a descriptive <title> ('B.Tech CSE | Chitkara University'), meta description, meta keywords, meta author, and a favicon link.
+
+The body uses semantic HTML5 landmarks: <header>, <nav>, <main>, multiple <section> blocks (#about, #subjects, #skills, #careers, #contact), and <footer>.
+
+A clear heading hierarchy (<h1> for the university, <h2> for programme and section titles) structures the content for both readers and search crawlers.
+
+Images include descriptive alt attributes, and navigation links provide clean internal anchoring.
+
+Conclusion: Thus, an online college course webpage was created incorporating essential meta tags, a favicon, a descriptive page title, semantic HTML5 landmarks, and structured headings. Following these foundational SEO practices improves discoverability, mobile readiness, and content clarity.
+
+Clean metadata and semantic markup ensure that both users and search engines can interpret the webpage accurately.
+
+
+
+Notes:
+
+Referenced code file: 8thlabplan.html.

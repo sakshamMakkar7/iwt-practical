@@ -1,0 +1,33 @@
+Practical 22 - Deploying a Static Website on GitHub Pages
+
+
+
+Aim: Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files.
+
+Theory: GitHub Pages is a free static site hosting service provided by GitHub that publishes HTML, CSS, JavaScript, and media files directly from a GitHub repository over HTTPS.
+
+The standard deployment workflow involves:
+1. Creating a public (or supported) GitHub repository and organizing the static website files with a root entry file (typically index.html) and relative paths for CSS and assets.
+2. Uploading or pushing the tested HTML, CSS, and media files to the repository's main branch.
+3. Enabling GitHub Pages in Repository Settings -> Pages by selecting the source branch (e.g., main) and root folder (/).
+4. Accessing the live site at https://<username>.github.io/<repository-name>/ and verifying that all styles, links, and assets load properly.
+
+Explanation:
+
+This experiment prepares the Student Tech Club static website (22thlabplan.html and 22style.css) for hosting on GitHub Pages.
+
+The site features a clean header, navigation bar, Welcome banner, About Our Club highlights, Our Activities cards (Web Development, C Programming, Artificial Intelligence), and Upcoming Club Activities.
+
+All styling is consolidated into a single external stylesheet (22style.css) linked via a relative path so it resolves cleanly on GitHub Pages.
+
+Responsive Flexbox rules and media queries ensure the deployed static site works smoothly for all visitors.
+
+Conclusion: Thus, a tested and optimized static website was prepared and configured for deployment on GitHub Pages. Hosting static sites via GitHub Pages provides reliable, HTTPS-enabled public access directly from version-controlled source files.
+
+Using relative asset paths and a clean root structure ensures seamless deployment without broken styles or links.
+
+
+
+Notes:
+
+Referenced code files: 22thlabplan.html and 22style.css. Note: Rename 22thlabplan.html to index.html when uploading to the root of a GitHub Pages repository.

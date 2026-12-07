@@ -1,0 +1,39 @@
+Practical 03 - Department Webpage
+
+
+
+Aim: Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+Theory: Semantic HTML5 elements clearly describe their meaning and role to both the browser and the developer. Unlike generic containers such as <div> or layout tables, semantic tags convey the structure and purpose of each part of a webpage, improving accessibility for screen readers, maintainability for developers, and indexing for search engines.
+
+Key semantic HTML5 elements include:
+<header>: Represents introductory content or a group of navigational aids, typically containing a logo, title, and subtitle.
+<nav>: Defines a block of major navigation links, such as section anchors or site-wide menus.
+<section>: Groups thematically related content, usually accompanied by a heading.
+<article>: Represents self-contained, independent content such as a news post, announcement, or department highlight.
+<aside>: Holds tangential or supplementary content, such as quick facts, sidebars, or useful resource links.
+<footer>: Defines the closing section of a page or container, often containing copyright notices, contact details, or institutional info.
+
+Explanation:
+
+This experiment builds a Department of Computer Science and Engineering webpage for Chitkara University, Punjab.
+
+A top header banner displays the Chitkara University logo, department title, and location.
+
+A navigation bar provides quick internal anchor links to #about, #programmes, #subjects, #careers, and #resources.
+
+The page organizes department details into clear numbered sections: About the Department, Programme Information table, Core Subject Areas, Practical Learning, Technology Areas, Career Opportunities, Important Student Skills, and Useful Resources.
+
+Both unordered lists (<ul>) and ordered lists (<ol>) present subjects, career paths, and recommended student skills.
+
+External hyperlinks connect visitors to official university and learning resources.
+
+Conclusion: Thus, a structured department webpage was developed presenting academic programmes, core subjects, practical learning areas, and career opportunities. Organizing content into logical header, navigation, content, and resource blocks makes institutional information easy to browse and understand.
+
+Using semantic HTML5 elements in place of layout tables further strengthens accessibility, code clarity, and search engine readability.
+
+
+
+Notes:
+
+Referenced code file: 3rdlabplan.html. Note: 3rdlabplan.html currently uses table-based layout and anchor links; refactoring its structural blocks into <header>, <nav>, <section>, <article>, <aside>, and <footer> directly fulfills semantic HTML5 best practices.

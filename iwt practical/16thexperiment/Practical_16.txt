@@ -1,0 +1,34 @@
+Practical 16 - CSS Pseudo-Classes and Pseudo-Elements
+
+
+
+Aim: Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+Theory: CSS pseudo-classes and pseudo-elements allow developers to style elements based on their state or insert virtual content without adding extra HTML markup.
+
+Pseudo-classes (single colon :) target an element's dynamic state or structural position, such as :hover when a pointer rests on a link or button, :focus during keyboard navigation, :active when clicked, or :first-child/:nth-child() for structural selection.
+
+Pseudo-elements (double colon ::) style or generate specific parts of an element:
+::before inserts generated content (via the content property) immediately before an element's actual content.
+::after inserts generated content immediately after an element's content.
+They are widely used for decorative badges, icons, quotation marks, underlines, and visual accents while keeping HTML clean.
+
+Explanation:
+
+This experiment creates the Creative Learning Hub webpage showcasing Web Development, Programming, and Artificial Intelligence courses.
+
+16style.css uses pseudo-classes such as nav a:hover and button/card hover states to provide interactive visual feedback.
+
+Pseudo-elements ::before and ::after are used to insert decorative accents, icons, or badges onto headings, list items, or cards without modifying the HTML structure.
+
+Flexbox and media queries keep the course cards and Why Choose Us list responsive.
+
+Conclusion: Thus, a webpage was developed using CSS pseudo-classes and the ::before and ::after pseudo-elements to enhance interactivity and add decorative content without cluttering the HTML.
+
+Separating decorative visual flourishes into CSS pseudo-elements keeps markup semantic, clean, and easier to maintain.
+
+
+
+Notes:
+
+Referenced code files: 16thlabplan.html and 16style.css.

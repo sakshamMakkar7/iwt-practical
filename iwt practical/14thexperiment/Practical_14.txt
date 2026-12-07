@@ -1,0 +1,35 @@
+Practical 14 - Responsive Food Menu with CSS Flexbox
+
+
+
+Aim: Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+Theory: CSS Flexbox (Flexible Box Layout) is a one-dimensional layout model designed to distribute space and align items along a horizontal row or vertical column. Setting display: flex on a parent container turns its direct children into flex items.
+
+Key Flexbox properties include:
+flex-direction: Sets the main axis (row or column).
+flex-wrap: Allows items to wrap onto new lines (wrap) instead of overflowing horizontally on smaller screens.
+justify-content: Aligns items along the main axis (e.g., center, space-between, space-around).
+align-items: Aligns items along the cross axis.
+gap: Adds consistent spacing between flex items without extra margin hacks.
+flex / flex-basis / min-width: Controls how items grow or shrink to fill available space.
+
+Explanation:
+
+This experiment builds the Foodie Hub responsive food menu webpage featuring Cheese Pizza, Classic Burger, White Sauce Pasta, Grilled Sandwich, French Fries, and Cold Coffee.
+
+Flexbox containers organize menu cards in a flexible row layout with flex-wrap and consistent gap spacing.
+
+Card alignment, padding, price tags, and Order buttons use Flexbox properties for uniform sizing and clean visual balance.
+
+Media queries adjust layout direction and card sizing so the menu remains easy to browse on both desktop and mobile screens.
+
+Conclusion: Thus, a responsive food menu was developed using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing. Flexbox eliminates fragile float-based layouts and allows cards to reflow naturally across viewports.
+
+These Flexbox techniques are widely used in modern navigation bars, product catalogues, and card-based interfaces.
+
+
+
+Notes:
+
+Referenced code files: 14thlabplan.html and 14thstyle.css.

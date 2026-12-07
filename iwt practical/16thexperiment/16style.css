@@ -1,0 +1,239 @@
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #334155;
+}
+
+/* Header */
+header {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+/* Navigation */
+nav {
+    background-color: #1e40af;
+    text-align: center;
+    padding: 16px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+}
+
+/* Pseudo-class :hover */
+nav a:hover {
+    color: #facc15;
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #dbeafe;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+/* Pseudo-element ::before */
+.hero h2::before {
+    content: "★ ";
+    color: #f59e0b;
+}
+
+/* Pseudo-element ::after */
+.hero h2::after {
+    content: " ★";
+    color: #f59e0b;
+}
+
+.hero h2 {
+    color: #1e40af;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* Button */
+button {
+    background-color: #1e40af;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Pseudo-class :hover */
+button:hover {
+    background-color: #172554;
+}
+
+/* Section Title */
+.section-title {
+    text-align: center;
+    color: #172554;
+    margin: 30px 0;
+}
+
+/* Course Container */
+.course-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Course Cards */
+.course-card {
+    background-color: white;
+    width: 300px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* Pseudo-class :hover */
+.course-card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* Course Icon */
+.course-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.course-card h3 {
+    color: #1e40af;
+    margin-bottom: 12px;
+}
+
+.course-card p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Course Links */
+.course-card a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Pseudo-class :hover */
+.course-card a:hover {
+    color: #dc2626;
+}
+
+/* Features */
+.features {
+    background-color: white;
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.features ul {
+    list-style: none;
+}
+
+/* Pseudo-element ::before */
+.features li::before {
+    content: "✓ ";
+    color: #16a34a;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+/* Pseudo-class :first-child */
+.features li:first-child {
+    color: #1e40af;
+    font-weight: bold;
+}
+
+/* Pseudo-class :nth-child */
+.features li:nth-child(odd) {
+    background-color: #eff6ff;
+}
+
+/* Pseudo-class :last-child */
+.features li:last-child {
+    border-bottom: 2px solid #2563eb;
+}
+
+.features li {
+    padding: 12px;
+    margin: 5px 0;
+}
+
+/* Student Section */
+.student {
+    background-color: #dbeafe;
+    text-align: center;
+    padding: 25px;
+    line-height: 2;
+}
+
+.student h2 {
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+/* Footer */
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+/* Pseudo-element ::selection */
+::selection {
+    background-color: #1e40af;
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 650px) {
+    .course-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .course-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+}

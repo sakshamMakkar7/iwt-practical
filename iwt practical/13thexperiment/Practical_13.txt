@@ -1,0 +1,33 @@
+Practical 13 - Product Card Layout and CSS Box Model
+
+
+
+Aim: Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Theory: Every HTML element is rendered by the browser as a rectangular box governed by the CSS Box Model. The box model consists of four concentric layers:
+Content: The inner area holding text or images, sized with width and height.
+Padding: Transparent space between the content and the border.
+Border: A visible or invisible line wrapping the padding and content.
+Margin: Transparent outer space separating the element from neighboring elements.
+
+By default (box-sizing: content-box), adding padding or borders increases an element's total rendered width and height beyond its declared width/height, often causing layout overflow. Setting box-sizing: border-box forces padding and borders to be included inside the declared width and height, making card grids and responsive layouts predictable and easy to align.
+
+Explanation:
+
+This experiment creates the TechStore product catalogue webpage showcasing six products: Wireless Headphones, Smart Watch, Wireless Keyboard, Gaming Mouse, Bluetooth Speaker, and Power Bank.
+
+The universal selector (* { margin: 0; padding: 0; box-sizing: border-box; }) resets browser defaults and applies border-box sizing across all elements.
+
+Each product card uses consistent padding, borders, rounded corners, background colors, and margins to create clean visual separation.
+
+Buttons, hover transitions, and media queries ensure the card layout adapts cleanly across screen sizes.
+
+Conclusion: Thus, a product card layout was designed using margins, padding, borders, backgrounds, width, height, and box-sizing: border-box. Applying border-box sizing ensures that cards maintain uniform dimensions without unexpected overflow.
+
+Understanding the CSS Box Model is fundamental for building card grids, dashboards, and responsive layouts.
+
+
+
+Notes:
+
+Referenced code files: 13thlabplan.html and 13style.css.

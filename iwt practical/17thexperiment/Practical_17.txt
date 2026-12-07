@@ -1,0 +1,31 @@
+Practical 17 - CSS Transforms, Transitions, and Keyframe Animations
+
+
+
+Aim: Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+Theory: Motion and micro-interactions make web interfaces feel responsive and engaging when used purposefully. CSS provides three core tools for motion without requiring JavaScript:
+
+CSS Transforms (transform): Visually manipulate an element's geometry in 2D or 3D space using functions like translate(), scale(), rotate(), and skew() without disrupting surrounding document flow.
+CSS Transitions (transition): Smoothly animate property changes (such as background color, box-shadow, or transform) over a specified duration and timing function when a state changes (e.g., on :hover).
+Keyframe Animations (@keyframes and animation): Define multi-step animation sequences with named percentages (0%, 50%, 100% or from/to) that can run automatically, repeat, or alternate continuously.
+
+Explanation:
+
+This experiment builds the Creative Design Studio webpage demonstrating CSS Transform, CSS Transition, and Keyframe Animation cards alongside a Creative Image Gallery.
+
+17style.css applies smooth transition rules and transform effects (such as scaling or lifting) when hovering over cards, buttons, and gallery images (Beautiful Nature, Modern Architecture, Travel Memories).
+
+A dedicated @keyframes animation continuously animates the showcase element in the 'Watch CSS Animation' section.
+
+Responsive Flexbox rules ensure animated cards and gallery items adapt cleanly across viewports.
+
+Conclusion: Thus, a website was created applying CSS transforms, transitions, and @keyframes animations to cards, buttons, and gallery images. These techniques provide smooth visual feedback and dynamic motion using pure CSS.
+
+Hardware-accelerated properties like transform and opacity keep animations fluid without hurting page performance.
+
+
+
+Notes:
+
+Referenced code files: 17thlabplan.html and 17style.css.

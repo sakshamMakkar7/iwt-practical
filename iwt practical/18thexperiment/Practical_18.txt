@@ -1,0 +1,30 @@
+Practical 18 - Web Page Layout Using Bootstrap Grid System and Utilities
+
+
+
+Aim: Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+Theory: Bootstrap is a popular open-source front-end framework that accelerates responsive web development using pre-built CSS components, a mobile-first 12-column grid system, and utility classes.
+
+Bootstrap Grid System: Uses .container (or .container-fluid), .row, and column classes (.col-*, .col-md-*, .col-lg-*) based on Flexbox to divide each row into up to 12 responsive columns. Columns automatically stack on smaller screens and align side-by-side at larger breakpoints.
+Bootstrap Utility Classes: Provide single-purpose helper classes for spacing (m-*, p-*), colors (bg-*, text-*), typography (fw-bold, text-center), borders, shadows, and display/flex alignment without writing repetitive custom CSS.
+
+Explanation:
+
+This experiment creates the LearnSpace educational platform layout using Bootstrap 5.3.3 (loaded via jsDelivr CDN) and custom styles in 18style.css.
+
+A responsive Bootstrap navbar provides navigation links across desktop and mobile viewports.
+
+The grid system (.container, .row, .col-md-*) structures the About Our Platform section, Our Popular Courses cards, and the four-column Why Choose LearnSpace highlights.
+
+Bootstrap utility classes handle padding, margins, rounded corners, text alignment, and shadow effects, complemented by gradient header styling in 18style.css.
+
+Conclusion: Thus, a responsive web page layout was developed using the Bootstrap 5 Grid System and utility classes. The 12-column grid and ready-made spacing/typography utilities enabled rapid layout construction with minimal custom CSS.
+
+Combining Bootstrap's grid with light custom styling provides a fast, consistent workflow for responsive websites.
+
+
+
+Notes:
+
+Referenced code files: 18thlabplan.html and 18style.css.

@@ -1,0 +1,33 @@
+Practical 15 - Responsive News Portal with Media Queries
+
+
+
+Aim: A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+Theory: Responsive Web Design (RWD) ensures a webpage adapts smoothly to any screen size—from mobile phones to tablets and widescreen desktops—using a single codebase.
+
+Core building blocks of RWD include:
+Viewport Meta Tag: Instructs mobile browsers to match the page width to the device screen width rather than zooming out a desktop layout.
+Relative and Viewport Units: Units like rem, em, %, vw, and vh scale typography, padding, and containers proportionally instead of relying on rigid pixel sizes.
+CSS Grid & Flexbox: Enable multi-column desktop layouts (such as main content plus a sidebar) to collapse into single-column stacks on smaller screens.
+Breakpoints and Media Queries (@media): Apply conditional CSS rules at specific screen widths (e.g., @media (max-width: 768px)) to adjust columns, font sizes, and navigation.
+
+Explanation:
+
+This experiment creates the Daily News responsive news portal using semantic <header>, <nav>, <main>, <article>, <aside>, and <footer> elements.
+
+15thstyle.css uses relative rem units for body text, header titles, padding, and navigation spacing so proportions scale cleanly.
+
+A two-column layout pairs Top Headlines and Latest News articles (covering AI in Education, Cricket, Smartphones, and Football) with an <aside> sidebar for Trending Topics and Stay Updated subscription.
+
+CSS Grid, Flexbox, and @media breakpoints reorganize the multi-column layout into a readable single-column view on tablets and mobile devices.
+
+Conclusion: Thus, a responsive news portal was built using relative units, flexible layout containers, breakpoints, and CSS media queries. The portal remains legible and well-structured across mobile phones, tablets, and desktop monitors.
+
+Combining semantic layout tags with responsive breakpoints is essential for modern multi-device web development.
+
+
+
+Notes:
+
+Referenced code files: 15thlabplan.html and 15thstyle.css.

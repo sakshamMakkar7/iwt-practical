@@ -1,0 +1,338 @@
+/* Universal Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #334155;
+}
+
+/* Header */
+header {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Navigation */
+nav {
+    background-color: #1e40af;
+    padding: 16px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #facc15;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(120deg, #dbeafe, #bfdbfe);
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero-content {
+    animation: slideIn 1.5s ease;
+}
+
+.hero h2 {
+    color: #172554;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #1e40af;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #172554;
+    transform: scale(1.1);
+}
+
+/* Section Titles */
+.section-title {
+    text-align: center;
+    color: #172554;
+    font-size: 27px;
+    margin: 35px 0;
+}
+
+/* Effect Container */
+.effect-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+/* Effect Cards */
+.effect-card {
+    background-color: white;
+    width: 300px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.effect-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.effect-card h3 {
+    color: #1e40af;
+    margin: 15px 0;
+}
+
+.effect-card p {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+/* Effect Icons */
+.effect-icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+/* Transform: Rotate */
+.rotate {
+    transition: transform 0.5s;
+}
+
+.rotate:hover {
+    transform: rotate(180deg);
+}
+
+/* Transform: Scale */
+.scale {
+    transition: transform 0.5s;
+}
+
+.scale:hover {
+    transform: scale(1.4);
+}
+
+/* Keyframe Animation: Bounce */
+.bounce {
+    animation: bounce 2s infinite;
+}
+
+/* Buttons */
+button {
+    background-color: #1e40af;
+    color: white;
+    border: none;
+    padding: 11px 25px;
+    margin-top: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #172554;
+    transform: scale(1.08);
+}
+
+/* Gallery */
+.gallery {
+    margin-top: 45px;
+}
+
+.image-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+/* Image Cards */
+.image-card {
+    width: 300px;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.4s;
+}
+
+.image-card:hover {
+    transform: scale(1.04);
+}
+
+.image-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.image-card img:hover {
+    transform: scale(1.1);
+}
+
+.image-card h3 {
+    color: #1e40af;
+    margin: 15px 0 8px;
+}
+
+.image-card p {
+    padding: 0 12px 18px;
+}
+
+/* Animation Section */
+.animation-section {
+    background-color: #dbeafe;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 40px;
+}
+
+.animation-section h2 {
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+.animation-box {
+    width: 250px;
+    height: 65px;
+    background-color: white;
+    border-radius: 40px;
+    margin: 30px auto;
+    position: relative;
+}
+
+/* Moving Circle */
+.moving-circle {
+    width: 45px;
+    height: 45px;
+    background-color: #2563eb;
+    border-radius: 50%;
+    position: absolute;
+    top: 10px;
+    left: 5px;
+    animation: moveCircle 3s infinite alternate ease-in-out;
+}
+
+/* Keyframe: Slide Animation */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Keyframe: Bounce Animation */
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* Keyframe: Moving Circle */
+@keyframes moveCircle {
+    from {
+        left: 5px;
+    }
+
+    to {
+        left: 195px;
+    }
+}
+
+/* Contact Section */
+.contact {
+    background-color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 35px;
+    line-height: 2;
+}
+
+.contact h2 {
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+/* Footer */
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+/* Responsive Design */
+@media (max-width: 650px) {
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .effect-container,
+    .image-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .effect-card,
+    .image-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+}

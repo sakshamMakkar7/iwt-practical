@@ -1,0 +1,33 @@
+Practical 23 - Website Maintenance, Link Checking, and Accessibility Verification
+
+
+
+Aim: Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+Theory: Website development does not end at deployment; ongoing maintenance keeps a live site accurate, accessible, and bug-free over time.
+
+Key website maintenance tasks include:
+Content Updates: Refreshing event announcements, academic notices, and resource details so visitors never see outdated information.
+Broken Link Auditing: Checking all internal anchor links, external URLs, and stylesheet/image paths to eliminate 404 errors.
+Code Validation: Re-running HTML5 and CSS3 validators after edits to ensure no syntax regressions were introduced.
+Accessibility and Responsiveness Checks: Verifying color contrast, semantic landmarks, form labels, keyboard navigation, and mobile/tablet breakpoints across viewports.
+
+Explanation:
+
+This experiment demonstrates ongoing maintenance on the Campus Life website (23thlabplan.html and 23style.css).
+
+Content sections cover Campus Updates (Academic Updates, Technical Activities, Student Resources), Campus Events (Web Development Workshop, Sports Activities, Student Project Exhibition), and a contact/feedback form.
+
+Semantic tags (<header>, <nav>, <main>, <article>, <section>, <footer>) and explicit <label> associations support accessibility.
+
+Consistent internal navigation links, clean CSS3 rules, and responsive @media breakpoints in 23style.css ensure reliable behavior across screen sizes.
+
+Conclusion: Thus, website maintenance tasks—including content updates, link verification, HTML/CSS validation, accessibility checks, and responsive testing—were performed. Routine maintenance keeps a deployed website trustworthy, usable, and standards-compliant.
+
+Treating validation and accessibility checks as part of every update prevents regressions over the site's lifecycle.
+
+
+
+Notes:
+
+Referenced code files: 23thlabplan.html and 23style.css.

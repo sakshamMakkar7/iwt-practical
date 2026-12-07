@@ -1,0 +1,33 @@
+Practical 11 - Inline, Internal, and External CSS
+
+
+
+Aim: Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Theory: Cascading Style Sheets (CSS) control the visual presentation, layout, colors, and typography of HTML documents. CSS can be applied in three ways, each with different scope and precedence:
+
+1. Inline CSS: Written directly inside an HTML element's style attribute (e.g., style="color: #dc2626;"). It applies only to that single element and has the highest specificity among the three methods.
+2. Internal CSS: Placed inside a <style> element within the <head> section of an HTML file. It styles elements across that specific page.
+3. External CSS: Stored in a separate .css file and linked via <link rel="stylesheet" href="...">. It is the best practice for multi-page websites because styles can be reused and maintained centrally.
+
+CSS also introduces selectors (element, class, descendant, pseudo-class), color formats (named, hex, rgb/rgba), measurement units (px, %, em, rem), and typography properties (font-family, font-size, font-weight, text-align, text-decoration).
+
+Explanation:
+
+This experiment creates a Student Learning Portal webpage demonstrating all three CSS inclusion methods together.
+
+External CSS is linked in the <head> (<link rel='stylesheet' href='style.css'>), while Internal CSS in a <style> block defines the page background, header, navigation bar, card containers, flexbox subject boxes, and footer.
+
+Inline CSS is applied directly to a paragraph in the About section (color: #dc2626; font-size: 18px; font-weight: bold;) to demonstrate element-level override.
+
+The companion stylesheet (11style.css) styles headings, buttons, hover transitions, and shadows using hex colors, rgba values, px units, and Arial typography.
+
+Conclusion: Thus, a webpage was successfully styled using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and text styling. Observing how all three methods interact confirms CSS's cascading priority rules.
+
+External stylesheets are established as the cleanest approach for scalable, maintainable web design.
+
+
+
+Notes:
+
+Referenced code files: 11thlabplan.html and 11style.css. Note: 11thlabplan.html references href='style.css' while the attached CSS file is named 11style.css; rename or update the href if testing locally.

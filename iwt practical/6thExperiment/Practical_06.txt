@@ -1,0 +1,39 @@
+Practical 06 - Online Student Registration Portal Form
+
+
+
+Aim: A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+Theory: HTML forms (<form>) are the primary mechanism for collecting user input on the web and sending it to a server for processing. The <form> element uses attributes such as action (the destination URL) and method (GET or POST) to control submission.
+
+Common HTML5 form controls include:
+Text and Specialized Inputs (<input type="text">, email, tel, date, password, file): Capture single-line text, emails, phone numbers, dates, masked passwords, and file uploads.
+Radio Buttons (<input type="radio">): Allow the user to select exactly one option from a mutually exclusive group sharing the same name attribute.
+Checkboxes (<input type="checkbox">): Allow multiple independent selections or a single confirmation/declaration toggle.
+Dropdown Lists (<select> with <option>): Present a compact list of predefined choices.
+Text Areas (<textarea>): Collect multi-line text such as residential addresses or comments.
+Buttons (<input type="submit">, <input type="reset">, or <button>): Trigger form submission or clear all entered values.
+
+Explanation:
+
+This experiment implements a New Student Registration Portal form for Chitkara University.
+
+The form is divided into Personal Information, Academic Information, Course Selection, and Declaration sections.
+
+It includes text inputs (Full Name, Roll Number), date picker (Date of Birth), email, telephone, radio buttons (Gender), and a multi-line textarea (Address).
+
+Dropdown lists (<select>) let students choose their Qualification, Passing Year, Programme (B.Tech., BCA, BBA), and Specialisation.
+
+Checkboxes capture student interests (Programming, Web Development, Artificial Intelligence) and a mandatory confirmation declaration, alongside a file input for a photograph.
+
+Submit and Reset buttons allow users to submit or clear the form.
+
+Conclusion: Thus, a complete student registration form was created using HTML5 input controls, dropdown menus, radio buttons, checkboxes, text areas, and action buttons. The form collects structured personal, academic, and course data cleanly.
+
+This forms the foundation for adding client-side HTML5 validation and accessible form labels in subsequent experiments.
+
+
+
+Notes:
+
+Referenced code file: 6thlabplan.html. Note: A password field (<input type='password'>) is demonstrated in Practical 07's enhanced validation form.

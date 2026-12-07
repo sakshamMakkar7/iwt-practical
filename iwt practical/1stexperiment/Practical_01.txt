@@ -1,0 +1,39 @@
+Practical 01 - Client-Server Architecture and HTTP Observation
+
+
+
+Aim: Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Theory: Client-server architecture is a distributed computing model in which two main components, the client and the server, communicate over a network. The client is the device or software application (such as Google Chrome, Mozilla Firefox, or Microsoft Edge) that initiates a request for a resource or service. The server is a computer or software system that listens for incoming requests, processes them, and returns an appropriate response such as HTML documents, CSS stylesheets, JavaScript files, images, or application data.
+
+When a user enters a website URL into a browser, the Domain Name System (DNS) translates the human-readable domain name into an IP address. The browser then establishes a connection to the server and sends a request using HTTP (Hypertext Transfer Protocol) or its encrypted counterpart, HTTPS. A single webpage often triggers multiple HTTP requests because separate resources like images, stylesheets, scripts, and fonts are fetched individually.
+
+HTTP is an application-layer, stateless protocol, meaning each request-response exchange is independent by default, though cookies and sessions can maintain user state across requests. An HTTP request includes a method (such as GET to retrieve data or POST to submit data), a URL or path, request headers (such as User-Agent and Accept), and an optional request body. An HTTP response includes a status code (such as 200 OK, 301/302 Redirect, 404 Not Found, or 500 Internal Server Error), response headers, and a response body.
+
+Browser Developer Tools provide built-in utilities for inspecting webpages and network traffic. The Network panel records all HTTP requests made while loading or interacting with a page, displaying each resource's name, request method, status code, type, transferred size, and timing breakdown. Selecting a specific request reveals its Headers, Payload, Response/Preview, and Timing tabs.
+
+Explanation:
+
+This experiment studies the client-server communication model and the complete HTTP request-response cycle.
+
+The user opens a webpage in a modern browser and launches Developer Tools using F12 or Ctrl+Shift+I.
+
+Switching to the Network tab and reloading the page records all outgoing HTTP requests and incoming server responses.
+
+Inspecting individual entries reveals the request URL, HTTP method (such as GET or POST), and HTTP status code (such as 200 OK).
+
+The Headers section displays request headers sent by the browser and response headers returned by the web server.
+
+The Response and Preview tabs show the actual HTML, CSS, image, or data payload delivered by the server.
+
+The Timing tab illustrates how long DNS lookup, connection setup, waiting (TTFB), and content download took for each resource.
+
+Conclusion: Thus, Client-Server Architecture and the HTTP request-response lifecycle were studied and observed in real time using Browser Developer Tools. By inspecting network traffic, we confirmed how browsers fetch HTML documents and supporting assets from web servers using standardized methods, headers, and status codes.
+
+Understanding how clients and servers exchange data lays the essential groundwork for web development, debugging broken resources, and optimizing webpage loading performance in subsequent experiments.
+
+
+
+Notes:
+
+Referenced source file: Experiment-1_lab 1-2.pdf.

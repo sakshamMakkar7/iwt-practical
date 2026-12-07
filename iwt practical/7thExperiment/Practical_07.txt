@@ -1,0 +1,39 @@
+Practical 07 - HTML5 Form Validation
+
+
+
+Aim: Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+Theory: Client-side form validation ensures that users provide complete and properly formatted data before the form is submitted to a server, reducing errors and improving user experience. HTML5 provides built-in validation attributes that browsers enforce automatically without requiring JavaScript.
+
+Key HTML5 validation attributes include:
+required: Prevents form submission if the field is left empty.
+type="email" / type="number" / type="date": Automatically validates email syntax, numeric values, and valid calendar dates.
+minlength and maxlength: Enforce minimum and maximum character lengths for text and password fields.
+min and max: Restrict numeric or date inputs to an acceptable range.
+pattern: Uses a regular expression (such as [0-9]{10}) to enforce exact formatting rules, often paired with a title attribute to explain the expected format to the user.
+placeholder: Displays a helpful example inside the input box before typing.
+
+Explanation:
+
+This experiment enhances the Chitkara University Student Registration Portal with native HTML5 validation.
+
+Full Name uses required, minlength='3', maxlength='40', and a placeholder.
+
+Email Address uses type='email' and required, while Mobile Number and Roll Number use pattern='[0-9]{10}' with descriptive title hints.
+
+Password enforces security length constraints using type='password', required, minlength='8', and maxlength='20'.
+
+Age restricts numeric input using type='number', min='16', max='60', and required.
+
+Programme (<select>), Specialisation (radio buttons), Address (<textarea>), and Declaration (checkbox) all use required so no mandatory field can be skipped.
+
+Conclusion: Thus, the student registration form was enhanced with built-in HTML5 validation attributes including required, pattern, min, max, minlength, maxlength, and email. The browser automatically blocks invalid submissions and prompts the user with clear feedback.
+
+Native HTML5 validation improves data quality and usability while keeping client-side code clean and lightweight.
+
+
+
+Notes:
+
+Referenced code file: 7thlabplan.html.
